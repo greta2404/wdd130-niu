@@ -209,6 +209,81 @@ nav a:hover {
     color: #FFFFFF;
 }
 
+/* Fantasy collection */
+
+.fantasy-page {
+    padding: 40px 20px 70px;
+}
+
+.fantasy-introduction {
+    max-width: 900px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.fantasy-introduction h1 {
+    margin: 0 0 10px;
+}
+
+.fantasy-introduction p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.fantasy-books {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.fantasy-books article {
+    background-color: #68745B;
+    color: #F0E6D3;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(56, 43, 39, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fantasy-books img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.fantasy-books h2 {
+    font-size: 1.7rem;
+    margin: 0 0 5px;
+}
+
+.fantasy-books p {
+    margin: 5px 0 10px;
+}
+
+.fantasy-books a {
+    background-color: #382B27;
+    color: #F0E6D3;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 5px;
+    margin-top: auto;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.fantasy-books a:hover {
+    background-color: #9C714C;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
 /* Suggestion box */
 
 .suggestion-box {
@@ -353,6 +428,10 @@ footer nav a:hover {
     .collections {
         grid-template-columns: 1fr;
         padding: 0 20px;
+    }
+
+    .fantasy-books {
+        grid-template-columns: 1fr;
     }
 
     .suggestion-box {
