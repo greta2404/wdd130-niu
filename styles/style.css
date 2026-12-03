@@ -149,17 +149,26 @@ nav a:hover {
     margin: 50px 20px;
 }
 
-.collections h2 {
-    grid-column: 1 / -1;
+.collections h2,
+.fantasy-introduction h1,
+.learn-more-introduction h1 {
     display: flex;
     align-items: center;
     gap: 40px;
     text-align: center;
+}
+
+.collections h2 {
+    grid-column: 1 / -1;
     margin: 0 70px;
 }
 
 .collections h2::before,
-.collections h2::after {
+.collections h2::after,
+.fantasy-introduction h1::before,
+.fantasy-introduction h1::after,
+.learn-more-introduction h1::before,
+.learn-more-introduction h1::after {
     content: "";
     flex: 1;
     height: 2.5px;
@@ -221,24 +230,28 @@ nav a:hover {
     text-align: center;
 }
 
-.fantasy-introduction h1 {
+.fantasy-introduction h1,
+.learn-more-introduction h1 {
     margin: 0 0 10px;
 }
 
-.fantasy-introduction p {
+.fantasy-introduction p,
+.learn-more-introduction p {
     margin: 0;
     font-size: 1.1rem;
+    font-style: italic;
 }
 
 .fantasy-books {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
     max-width: 1100px;
     margin: 0 auto;
 }
 
 .fantasy-books article {
+    min-width: 0;
     background-color: #68745B;
     color: #F0E6D3;
     border-radius: 8px;
@@ -251,9 +264,10 @@ nav a:hover {
 }
 
 .fantasy-books img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
+    width: auto;
+    max-width: 100%;
+    height: 230px;
+    object-fit: contain;
     border-radius: 5px;
     margin-bottom: 12px;
 }
@@ -279,6 +293,93 @@ nav a:hover {
 }
 
 .fantasy-books a:hover {
+    background-color: #9C714C;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+@media screen and (max-width: 600px) {
+    .fantasy-books {
+        grid-template-columns: 1fr;
+    }
+
+    .learn-more-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .learn-more-content p {
+        width: 100%;
+    }
+}
+
+/* Learn more page */
+
+.learn-more-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 70px;
+}
+
+.learn-more-introduction {
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.learn-more-book {
+    margin-bottom: 20px;
+}
+
+.learn-more-book details {
+    background-color: #68745B;
+    color: #F0E6D3;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(56, 43, 39, 0.15);
+}
+
+.learn-more-book summary {
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.learn-more-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding-top: 20px;
+}
+
+.learn-more-content img {
+    width: auto;
+    max-width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.learn-more-content p {
+    max-width: 650px;
+    margin: 0;
+}
+
+.learn-more-back {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #382B27;
+    color: #F0E6D3;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.learn-more-back:hover {
     background-color: #9C714C;
     color: #FFFFFF;
     transform: translateY(-2px);
@@ -428,10 +529,6 @@ footer nav a:hover {
     .collections {
         grid-template-columns: 1fr;
         padding: 0 20px;
-    }
-
-    .fantasy-books {
-        grid-template-columns: 1fr;
     }
 
     .suggestion-box {
