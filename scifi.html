@@ -1,310 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tony's Library - Sci-Fi book reviews and recommendations.">
     <title>Tony's Library | Sci-Fi</title>
-
     <link rel="stylesheet" href="styles/style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary: #F0E6D3;
-            --secondary: #68745B;
-            --accent1: #382B27;
-            --accent2: #9C714C;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            background-color: var(--primary);
-            color: var(--accent1);
-            font-family: 'Lato', sans-serif;
-        }
-
-        header {
-            background-color: var(--accent1);
-            color: var(--primary);
-            padding: 20px 8%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
-        .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-
-        nav a {
-            color: var(--primary);
-            text-decoration: none;
-            margin-left: 20px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: var(--accent2);
-        }
-
-        .hero {
-            text-align: center;
-            padding: 50px 20px;
-            background-color: var(--secondary);
-            color: white;
-        }
-
-        h1, h2, h3 {
-            font-family: 'Playfair Display', serif;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-        }
-
-        .hero p {
-            font-style: italic;
-            font-size: 1.1rem;
-        }
-
-        main {
-            max-width: 1100px;
-            margin: auto;
-            padding: 40px 20px;
-        }
-
-        .intro {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto 40px;
-            line-height: 1.7;
-        }
-
-        .book-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-        }
-
-        .book-card {
-            background-color: #fffaf0;
-            border: 2px solid var(--accent2);
-            border-radius: 10px;
-            padding: 25px;
-            text-align: center;
-            box-shadow: 0 4px 8px rgba(56, 43, 39, 0.15);
-        }
-
-        .book-card h2 {
-            color: var(--secondary);
-        }
-
-        .book-cover {
-            width: 180px;
-            height: 270px;
-            margin: 0 auto 20px;
-            background-color: var(--accent1);
-            color: var(--primary);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 15px;
-            border: 5px solid var(--accent2);
-            box-shadow: 4px 5px 8px #aaa;
-            font-family: 'Playfair Display', serif;
-        }
-
-        .book-cover span {
-            font-size: 1.4rem;
-            font-weight: bold;
-        }
-
-        .book-cover small {
-            margin-top: 20px;
-        }
-
-        .book-card p {
-            line-height: 1.7;
-            text-align: left;
-        }
-
-        .rating {
-            color: var(--accent2);
-            font-weight: bold;
-        }
-
-        footer {
-            background-color: var(--accent1);
-            color: var(--primary);
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-        }
-
-        footer a {
-            color: var(--primary);
-            margin: 0 10px;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                justify-content: center;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 8px;
-            }
-
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-        }
-    </style>
 </head>
-
 <body>
 
-<header>
-    <div class="logo">📖 Tony's Library</div>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Tony's Library Logo">
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="fantasy.html">Fantasy</a>
-        <a href="scifi.html">Sci-Fi</a>
-    </nav>
-</header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fantasy.html">Fantasy</a>
+            <a href="scifi.html">Sci-Fi</a>
+        </nav>
+    </header>
 
-<section class="hero">
-    <h1>Sci-Fi</h1>
-    <p>Explore futuristic worlds and beyond.</p>
-</section>
+    <main>
+        <section class="scifi-page">
 
-<main>
+            <div class="scifi-introduction">
+                <h1>Sci-Fi</h1>
+                <p>Explore futuristic worlds and beyond.</p>
 
-    <section class="intro">
-        <h2>Welcome to the Sci-Fi Collection</h2>
-
-        <p>
-            Welcome to the Sci-fi section. If you are looking for a space adventure
-            with fighting and war, then you've come to the right place. With a
-            collection of stories from Dune to Project: Hail Mary you're bound to
-            find a high-class story for your Sci-fi needs.
-        </p>
-    </section>
-
-    <section class="book-grid">
-
-        <article class="book-card">
-
-            <div class="book-cover">
-                <span>PROJECT</span>
-                <span>HAIL MARY</span>
-                <small>Andy Weir</small>
+                <p>
+                    Welcome to the Sci-Fi section. If you are looking for a
+                    space adventure with fighting and war, then you've come
+                    to the right place. With a collection of stories from
+                    Dune to Project: Hail Mary, you're bound to find a
+                    high-class story for your Sci-Fi needs.
+                </p>
             </div>
 
-            <h2>Project: Hail Mary</h2>
+            <div class="scifi-books">
 
-            <p>
-                First on our list is Project: Hail Mary. It is a great story filled
-                with twists and turns and gut-wrenching moments. While there are
-                only a few characters, they are each filled with spirit and grit
-                and show a willingness to go above and beyond to save their worlds.
-            </p>
+                <article>
+                    <img src="images/project-hail-mary-cover.jpeg"
+                         alt="Cover of Project Hail Mary by Andy Weir">
 
-            <p class="rating">★★★★★</p>
+                    <h2>Project: Hail Mary</h2>
 
-        </article>
+                    <p>
+                        A great story filled with twists and turns and
+                        gut-wrenching moments. The characters are filled
+                        with spirit and grit and show a willingness to go
+                        above and beyond to save their worlds.
+                    </p>
 
-        <article class="book-card">
+                    <a href="LearnMore.html#project-hail-mary">Learn More</a>
+                </article>
 
-            <div class="book-cover">
-                <span>RED</span>
-                <span>RISING</span>
-                <small>Pierce Brown</small>
+                <article>
+                    <img src="images/red-rising-cover.jpeg"
+                         alt="Cover of Red Rising by Pierce Brown">
+
+                    <h2>Red Rising</h2>
+
+                    <p>
+                        A young man discovers the truth about his life
+                        and fights his way into enemy territory to
+                        overthrow an empire from the inside. The action
+                        and character development make this story exciting.
+                    </p>
+
+                    <a href="LearnMore.html#red-rising">Learn More</a>
+                </article>
+
+                <article>
+                    <img src="images/dune-cover.jpeg"
+                         alt="Cover of Dune by Frank Herbert">
+
+                    <h2>Dune</h2>
+
+                    <p>
+                        A science fiction classic filled with politics,
+                        conflict, and survival. Follow a family forced
+                        from luxury into a dangerous world where
+                        competing factions fight for power.
+                    </p>
+
+                    <a href="LearnMore.html#dune">Learn More</a>
+                </article>
+
             </div>
+        </section>
+    </main>
 
-            <h2>Red Rising</h2>
+    <footer>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Tony's Library Logo">
+        </a>
 
-            <p>
-                Next up is Red Rising. When a young man loses his wife to tyranny,
-                he comes to realize that he grew up a slave and undergoes extensive
-                surgery to change from Red to Gold. He finds himself in enemy
-                territory fighting to become the best Gold so he can overthrow
-                the empire from the inside.
-            </p>
+        <p>Tony's Library &copy; 2026 | Anthony Niu</p>
 
-            <p>
-                The fight scenes in this story are fantastic. From humble beginnings
-                our main character fights to rise above and conquer all. We are
-                shown the main characters' flaws and weaknesses as well as their
-                strengths.
-            </p>
-
-            <p class="rating">★★★★★</p>
-
-        </article>
-
-        <article class="book-card">
-
-            <div class="book-cover">
-                <span>DUNE</span>
-                <small>Frank Herbert</small>
-            </div>
-
-            <h2>Dune</h2>
-
-            <p>
-                Our next book is Dune. While Dune might not be the most action-packed
-                in our list, it certainly lives up to being one of the greats.
-                In a world overcome with turmoil and politics, we find our main
-                character and his family trying to overcome the trials fighting
-                against them.
-            </p>
-
-            <p>
-                From the planet's harsh environment to the inner workings of their
-                political rivals, they are thrown from luxury and must survive
-                whatever means necessary.
-            </p>
-
-            <p>
-                I love this book for its political inner workings. We see several
-                of the factions' goals and what they are trying to accomplish.
-                Through several characters' perspectives, we see different points
-                of view during the same conflict and the flaws of each character.
-                It is a great book and one that I highly recommend.
-            </p>
-
-            <p class="rating">★★★★★</p>
-
-        </article>
-
-    </section>
-
-</main>
-
-<footer>
-    <p>📖 Tony's Library</p>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="fantasy.html">Fantasy</a>
-        <a href="scifi.html">Sci-Fi</a>
-    </nav>
-
-    <p>Discover your next great adventure.</p>
-</footer>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fantasy.html">Fantasy</a>
+            <a href="scifi.html">Sci-Fi</a>
+        </nav>
+    </footer>
 
 </body>
 </html>
