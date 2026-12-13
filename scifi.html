@@ -1,227 +1,310 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore science fiction books, reviews, and recommendations at Tony's Library.">
     <title>Tony's Library | Sci-Fi</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #F0E6D3;
+            --secondary: #68745B;
+            --accent1: #382B27;
+            --accent2: #9C714C;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--primary);
+            color: var(--accent1);
+            font-family: 'Lato', sans-serif;
+        }
+
+        header {
+            background-color: var(--accent1);
+            color: var(--primary);
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: var(--primary);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--accent2);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .book-card {
+            background-color: #fffaf0;
+            border: 2px solid var(--accent2);
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(56, 43, 39, 0.15);
+        }
+
+        .book-card h2 {
+            color: var(--secondary);
+        }
+
+        .book-cover {
+            width: 180px;
+            height: 270px;
+            margin: 0 auto 20px;
+            background-color: var(--accent1);
+            color: var(--primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            border: 5px solid var(--accent2);
+            box-shadow: 4px 5px 8px #aaa;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .book-cover span {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .book-cover small {
+            margin-top: 20px;
+        }
+
+        .book-card p {
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .rating {
+            color: var(--accent2);
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: var(--accent1);
+            color: var(--primary);
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--primary);
+            margin: 0 10px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Header and Navigation -->
-    <header>
+<header>
+    <div class="logo">📖 Tony's Library</div>
 
-        <a href="index.html">
-            <img src="images/logo.png" alt="Tony's Library Logo">
-        </a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="fantasy.html">Fantasy</a>
+        <a href="scifi.html">Sci-Fi</a>
+    </nav>
+</header>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="fantasy.html">Fantasy</a>
-            <a href="scifi.html">Sci-Fi</a>
-        </nav>
+<section class="hero">
+    <h1>Sci-Fi</h1>
+    <p>Explore futuristic worlds and beyond.</p>
+</section>
 
-    </header>
+<main>
 
-    <main>
+    <section class="intro">
+        <h2>Welcome to the Sci-Fi Collection</h2>
 
-        <!-- Hero Section -->
-        <section class="hero">
+        <p>
+            Welcome to the Sci-fi section. If you are looking for a space adventure
+            with fighting and war, then you've come to the right place. With a
+            collection of stories from Dune to Project: Hail Mary you're bound to
+            find a high-class story for your Sci-fi needs.
+        </p>
+    </section>
 
-            <h1>Explore Science Fiction</h1>
+    <section class="book-grid">
 
-            <p>
-                Travel beyond the stars and discover incredible
-                futuristic worlds, advanced technology, and
-                adventures beyond imagination.
-            </p>
+        <article class="book-card">
 
-            <img src="images/scifi_card.webp"
-                 alt="Science fiction landscape">
+            <div class="book-cover">
+                <span>PROJECT</span>
+                <span>HAIL MARY</span>
+                <small>Andy Weir</small>
+            </div>
 
-        </section>
-
-        <!-- Introduction -->
-        <section class="introduction">
-
-            <h2>About Science Fiction</h2>
-
-            <p>
-                Science fiction is a genre of literature that
-                explores futuristic technology, space travel,
-                artificial intelligence, and life beyond Earth.
-                These stories allow readers to imagine what the
-                future might look like and explore possibilities
-                that do not exist in our world today.
-            </p>
+            <h2>Project: Hail Mary</h2>
 
             <p>
-                From distant planets to advanced civilizations,
-                science fiction books take readers on exciting
-                adventures while exploring questions about
-                humanity, technology, and the universe.
+                First on our list is Project: Hail Mary. It is a great story filled
+                with twists and turns and gut-wrenching moments. While there are
+                only a few characters, they are each filled with spirit and grit
+                and show a willingness to go above and beyond to save their worlds.
             </p>
 
-        </section>
+            <p class="rating">★★★★★</p>
 
-        <!-- Featured Books -->
-        <section class="collections">
+        </article>
 
-            <h2>Popular Science Fiction Books</h2>
+        <article class="book-card">
 
-            <article>
+            <div class="book-cover">
+                <span>RED</span>
+                <span>RISING</span>
+                <small>Pierce Brown</small>
+            </div>
 
-                <h3>Dune</h3>
-
-                <p>
-                    Written by Frank Herbert, Dune takes place
-                    on the desert planet Arrakis. The story
-                    follows Paul Atreides as he becomes involved
-                    in a struggle over power, survival, and a
-                    valuable natural resource.
-                </p>
-
-                <p>
-                    Dune is known for its detailed world-building,
-                    political conflicts, and exploration of
-                    humanity's relationship with the environment.
-                </p>
-
-            </article>
-
-            <article>
-
-                <h3>The Martian</h3>
-
-                <p>
-                    Written by Andy Weir, The Martian follows
-                    astronaut Mark Watney after he becomes
-                    stranded on Mars during a space mission.
-                    He must use science, engineering, and
-                    problem-solving to survive.
-                </p>
-
-                <p>
-                    This book combines science, humor, and
-                    adventure to create an exciting story
-                    about human determination and exploration.
-                </p>
-
-            </article>
-
-            <article>
-
-                <h3>Ender's Game</h3>
-
-                <p>
-                    Written by Orson Scott Card, Ender's Game
-                    follows a young student named Ender Wiggin
-                    who is trained at a special school to
-                    prepare for a conflict involving humanity
-                    and an alien civilization.
-                </p>
-
-                <p>
-                    The story explores leadership, strategy,
-                    responsibility, and the challenges of
-                    growing up in a futuristic world.
-                </p>
-
-            </article>
-
-        </section>
-
-        <!-- Science Fiction Themes -->
-        <section class="introduction">
-
-            <h2>What Makes Science Fiction Special?</h2>
-
-            <article>
-
-                <h3>Space Exploration</h3>
-
-                <p>
-                    Science fiction often explores distant
-                    planets, galaxies, and the possibility
-                    of humans traveling beyond Earth.
-                </p>
-
-            </article>
-
-            <article>
-
-                <h3>Future Technology</h3>
-
-                <p>
-                    Many stories imagine advanced robots,
-                    artificial intelligence, futuristic
-                    transportation, and incredible inventions.
-                </p>
-
-            </article>
-
-            <article>
-
-                <h3>Alien Worlds</h3>
-
-                <p>
-                    Science fiction introduces readers to
-                    unfamiliar planets, new civilizations,
-                    and imaginative forms of life.
-                </p>
-
-            </article>
-
-        </section>
-
-        <!-- Suggestion Box -->
-        <section class="suggestion-box">
-
-            <h2>Recommend a Sci-Fi Book</h2>
+            <h2>Red Rising</h2>
 
             <p>
-                Have a favorite science fiction book?
-                Share a recommendation for Tony's Library!
+                Next up is Red Rising. When a young man loses his wife to tyranny,
+                he comes to realize that he grew up a slave and undergoes extensive
+                surgery to change from Red to Gold. He finds himself in enemy
+                territory fighting to become the best Gold so he can overthrow
+                the empire from the inside.
             </p>
 
-            <form>
+            <p>
+                The fight scenes in this story are fantastic. From humble beginnings
+                our main character fights to rise above and conquer all. We are
+                shown the main characters' flaws and weaknesses as well as their
+                strengths.
+            </p>
 
-                <label for="suggestion">New Book Suggestion:</label>
+            <p class="rating">★★★★★</p>
 
-                <textarea
-                    id="suggestion"
-                    name="suggestion"
-                    rows="5"
-                    placeholder="Recommend a science fiction book..."
-                    required></textarea>
+        </article>
 
-                <button type="submit">Submit Suggestion</button>
+        <article class="book-card">
 
-            </form>
+            <div class="book-cover">
+                <span>DUNE</span>
+                <small>Frank Herbert</small>
+            </div>
 
-        </section>
+            <h2>Dune</h2>
 
-    </main>
+            <p>
+                Our next book is Dune. While Dune might not be the most action-packed
+                in our list, it certainly lives up to being one of the greats.
+                In a world overcome with turmoil and politics, we find our main
+                character and his family trying to overcome the trials fighting
+                against them.
+            </p>
 
-    <!-- Footer -->
-    <footer>
+            <p>
+                From the planet's harsh environment to the inner workings of their
+                political rivals, they are thrown from luxury and must survive
+                whatever means necessary.
+            </p>
 
-        <a href="index.html">
-            <img src="images/logo.png" alt="Tony's Library Logo">
-        </a>
+            <p>
+                I love this book for its political inner workings. We see several
+                of the factions' goals and what they are trying to accomplish.
+                Through several characters' perspectives, we see different points
+                of view during the same conflict and the flaws of each character.
+                It is a great book and one that I highly recommend.
+            </p>
 
-        <p>Tony's Library &copy; 2026 | Anthony Niu</p>
+            <p class="rating">★★★★★</p>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="fantasy.html">Fantasy</a>
-            <a href="scifi.html">Sci-Fi</a>
-        </nav>
+        </article>
 
-    </footer>
+    </section>
+
+</main>
+
+<footer>
+    <p>📖 Tony's Library</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="fantasy.html">Fantasy</a>
+        <a href="scifi.html">Sci-Fi</a>
+    </nav>
+
+    <p>Discover your next great adventure.</p>
+</footer>
 
 </body>
 </html>
